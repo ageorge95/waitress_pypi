@@ -7,3 +7,4 @@ activate.bat
 /backups
 /activate.ps1
 /activate.sh
+/*.egg-info

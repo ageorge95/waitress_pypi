@@ -79,7 +79,7 @@ A lightweight, self-hosted private Python package index (PyPI) server backed by 
 
 4. **Run the server:**
    ```bash
-   python server.py
+   python -m waitress_pypi.server
    ```
 
 ---
